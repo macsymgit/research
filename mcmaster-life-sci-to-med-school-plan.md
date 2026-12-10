@@ -1814,12 +1814,14 @@ This section is the safety net that distinguishes a sustainable pre-med plan fro
 #### Physician Assistant (MPAS) — Year 4 cycle
 - **Schools (Ontario):** **McMaster Physician Assistant Education Program (MPAS)** — the closest-to-home option.
 - **McMaster MPAS specifics:**
-  - 2-year program, full-time, course-based.
+  - **Now becoming an MSc Physician Assistant:** 24-month, full-time, in-person program.
   - **60 seats** (expanded from ~26 in 2024); **~1,200 applicants → ~5% admit rate**.
-  - **Min 3.0 GPA**; 2025 cohort avg 3.79.
+  - **Min B+ (3.3/4.0 OMSAS) in the final 60 units** of a four-year degree; 2025 cohort avg 3.79.
+  - **No prerequisite courses or prior healthcare experience required.**
   - CanPRs only.
-  - CASPer required + MMI.
-  - Tuition ~$12,000/yr domestic.
+  - Virtual MMI (the current admissions page does not list CASPer — re-check in the application year).
+  - Tuition ~$12,000/yr domestic is the **current undergraduate-program rate**; MSc tuition not yet posted.
+  - *(Verified 2026-12-10 on the McMaster PA admissions page.)*
 - **Outcome:** Ontario PA average salary ~$130,930 gross; entry $91,507; senior $162,635.
 - **Strategic fit:** **MPAS is the strongest single Plan B for McMaster Life Sci students.** Direct application from your home university. 2-year program (faster than MD's 3-year MD + 2-year FM residency). Similar clinical work as a doctor under physician supervision.
 

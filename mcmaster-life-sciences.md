@@ -107,9 +107,12 @@ This is one of the most-asked questions from Life Sciences students who didn't g
 **Eligibility.** You must:
 - Have completed **exactly one year of undergraduate study** (no more — students with two or more years of post-secondary are ineligible).
 - Have **no prior undergraduate degree**.
-- Submit a **Level II program application** through Mosaic (opens **March/April**).
-- Complete the **mandatory BHSc Level II Supplementary Application** by the deadline.
-- Submit your **final Year 1 transcript** by **June 1**.
+- Submit a **Level II program application** through Mosaic — **deadline Thu Apr 29, 2027** (external applicants via OUAC: Apr 1, 2027).
+- Complete the **mandatory BHSc Level II Supplementary Application** — the portal is open **only Tue May 4 – Wed May 5, 2027**, with no extensions.
+- Submit your **final Year 1 transcript** by **June 1, 2027**. Offers are issued in **June 2027**.
+- **One shot only:** applicants who have completed more than Level I "will not be considered," so this window cannot be retried in Year 2.
+
+> The program has been renamed the **Honours Health Sciences Program** (formerly the Bachelor of Health Sciences (Honours) Program); the degree is still the BHSc. Official target enrolment: **240 Level I + 20 Level II transfers**, from 8,000+ applicants. *(Verified 2026-12-10 on the HHSP Level II page and FAQ.)*
 
 **Required Year 1 courses (6+6 units of Bio + Chem):**
 - **BIOLOGY 1A03** (Cellular & Molecular Biology) **and BIOLOGY 1M03** (Biodiversity, Evolution & Humanity) — both required
@@ -143,7 +146,7 @@ This is one of the most-asked questions from Life Sciences students who didn't g
 **Sources for transfer requirements:**
 - [BHSc Level II Program (HHSP)](https://hhsp.healthsci.mcmaster.ca/future-students/level-ii-program/)
 - [BHSc Level 2 Transfer Calendar Entry](https://academiccalendars.romcmaster.ca/preview_program.php?catoid=53&poid=27154)
-- [BHSc How to Apply — Level 2](https://bhsc.mcmaster.ca/future-students/how-to-apply-level-ii/)
+- [Honours Health Sciences Program FAQ (target enrolment, Level II requirements)](https://hhsp.healthsci.mcmaster.ca/faqs/)
 
 ---
 
@@ -495,11 +498,12 @@ The good news: a Life Sciences BSc is a credible launchpad for a range of profes
 
 #### Physician Assistant (McMaster MPAS)
 
-- **Admission (McMaster PAEP):** Class expanding to **60 seats**; **~1,200 applicants → ~2–3% admit rate** historically. Min 3.0 GPA; 2025 MMI cohort avg GPA 3.79. Canadian citizens/PRs only.
-- **Tuition:** ~$12,000/yr domestic + ~$1,600 fees + ~$2,500 equipment.
+- **Program change:** McMaster is converting the undergraduate PA program into an **MSc Physician Assistant** — **24 months, full-time, in person** (application for Sept 2027 entry: Nov 15, 2026 – Jan 14, 2027).
+- **Admission (McMaster PAEP):** Class expanding to **60 seats**; **~1,200 applicants → ~2–3% admit rate** historically. **Min B+ (3.3/4.0 OMSAS; 9.0/12) in the final 60 units** of a four-year degree (earlier 3.0 minimum is out of date); 2025 MMI cohort avg GPA 3.79. **No prerequisite courses and no prior healthcare experience required.** Selection uses a virtual MMI (the current admissions page does not list CASPer). Canadian citizens/PRs only.
+- **Tuition:** ~$12,000/yr domestic + ~$1,600 fees + ~$2,500 equipment — **these are the current undergraduate-program rates; MSc tuition is not yet posted** and may differ.
 - **Salary (Ontario):** Gross avg ~$130,930; entry $91,507; senior (8+ yrs) **$162,635**.
 - **Outlook:** **Growing field in Ontario** — provincially recognized in 2010s; expanding hospital and primary care roles.
-- **Life Sci fit:** **Excellent** — clinical sciences prereqs align directly.
+- **Life Sci fit:** **Excellent** — no prerequisites are required, but Life Sci coursework maps well onto the clinical curriculum.
 
 #### Chiropractic (CMCC, Toronto)
 
