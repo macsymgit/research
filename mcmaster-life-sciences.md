@@ -134,7 +134,7 @@ This is one of the most-asked questions from Life Sciences students who didn't g
 - Restriction: **Transfer applicants cannot apply to the BHSc Child Health Specialization** — only the regular Honours Health Sciences pathway.
 
 **Tactical advice if transfer is your goal:**
-1. **Target a 3.9+ Year 1 GPA in courses that are visible to the supp app reviewers** (Bio, Chem, English/writing-heavy electives). Reviewers don't see only your GPA — they read the courses you took.
+1. **Target a 3.9+ (11.0+/12) Year 1 GPA.** Officially, only two things decide the offer: your university grades and your Supplementary Application score. No CV, course-profile review or extra material is considered ([HHSP FAQ](https://hhsp.healthsci.mcmaster.ca/faqs/)). Your grade in every Year 1 course counts, and you must keep the 6 units of Bio + 6 units of Chem.
 2. **Take a writing-heavy elective** in Year 1 (e.g., a humanities course requiring 1500+ word essays). The BHSc supplementary application rewards strong written reasoning, and reviewers may notice your course profile.
 3. **Start drafting supp app responses in February.** The supplementary app prompts are intellectually demanding (often abstract questions like "Describe a time you sat with discomfort"). They cannot be drafted well in 48 hours.
 4. **Read the official prompts, not forum samples.** McMaster publishes each cycle's questions (the [2027 PDF](https://hhsp.healthsci.mcmaster.ca/wp-content/uploads/2023/04/HHSPSuppAppQuestions.pdf): two prompts, 1,500 characters each). The program warns that online-forum information about its admissions is often inaccurate, and posting or sharing answers is banned. Details: [`mcmaster-bhsc-level2-transfer-guide.md`](mcmaster-bhsc-level2-transfer-guide.md) §6.
