@@ -65,7 +65,7 @@ Use the 15-section structure documented in `references/document-template.md`. Th
 
 This template, not the anchor's section list, sets the structure. `mcmaster-life-sciences.md` is an 11-section pre-med variant: it folds Curriculum into Program Overview, replaces Sections 5–8 with a Realistic Probability Analysis, and has no Quick Stats Table. Drop a section only when it cannot apply (e.g., no co-op); say so in the Table of Contents.
 
-Target length: **~70–80K characters**; `mcmaster-life-sciences.md` is about 81K characters. Shorter reports skip detail the user has explicitly asked for; longer reports include filler that dilutes the verification work.
+Target length: **~70–80K characters**; `mcmaster-life-sciences.md` is about 84K characters. Shorter reports skip detail the user has explicitly asked for; longer reports include filler that dilutes the verification work.
 
 ### Step 3 — Voice and style
 
@@ -94,7 +94,7 @@ The repo convention pairs every English research doc with a Chinese (`-zh.md`) t
 
 ### Step 6 — Update README
 
-After completing both the English and Chinese versions, update `README.md` to add the new doc to the **Comprehensive Research Reports** table at the top, with one row per program. Populate both the English and Chinese columns in the same edit.
+After completing both the English and Chinese versions, update `README.md` to add the new doc to the table under **Comprehensive Research Report** at the top, with one row per program. Populate both the English and Chinese columns in the same edit.
 
 ## Output Format Quick Reference
 

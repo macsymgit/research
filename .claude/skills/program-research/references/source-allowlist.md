@@ -71,7 +71,7 @@ The repo's `.claude/settings.local.json` allowlists specific domains for WebFetc
 |---|---|---|
 | **OMSAS** | `ouac.on.ca/omsas` | Application timeline, fees, deadlines. Returns 403 to WebFetch; verify via authoritative search results and say so in the report |
 | **AAMC (MCAT)** | `aamc.org/services/mcat` | MCAT format, content, scoring |
-| **CASPer / Acuity Insights** | `acuityinsights.com` | CASPer test format, free practice |
+| **CASPer / Acuity Insights** | `acuityinsights.app` | CASPer test format, free practice |
 | **AFMC** | `afmc.ca` | Canadian Medical Education Statistics (applicants, matriculants, acceptance rates) |
 | **CaRMS** | `carms.ca` | Residency match results by discipline |
 | **PARO** | `myparo.ca/financial-primer/` | Ontario resident (PGY) salary scale; the HTML page parses, the PDF does not |

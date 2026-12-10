@@ -7,7 +7,7 @@ The repo pairs every comprehensive research report in English with a Chinese tra
 1. **Always produce the Chinese version automatically.** It is not optional and not a follow-up question — the `-zh.md` file is mandatory output of the `program-research` skill, written immediately after the English version is verified. Do not ask the user; do not stop after the English file.
 2. Match section structure, table structure, and citation links exactly. Do not rewrite or reorganize — translate.
 3. Verify line count after writing. Significant divergence (more than 10%) usually means a section was lost or the table-row count changed. Aim for ±5% match against the English file.
-4. After both files exist, update `README.md` to populate **both** the English and Chinese columns in the Comprehensive Research Reports table — never leave the Chinese cell as "pending."
+4. After both files exist, update `README.md` to populate **both** the English and Chinese columns in the table under Comprehensive Research Report — never leave the Chinese cell as "pending."
 
 ## Header Conventions
 
@@ -165,6 +165,6 @@ End the Chinese version with:
 ## After Writing the Translation
 
 1. **Verify line count is within ±5–10%** of the English version.
-2. **Verify section count matches** (15 sections + sub-sections).
+2. **Verify section count matches** the English file (sections + sub-sections), whether it uses the full 15-section template or a variant like the 11-section anchor.
 3. **Spot-check 3–5 numerical claims** against the English version — they should be byte-identical.
-4. **Update README.md** to add the Chinese row to the Comprehensive Research Reports table.
+4. **Update README.md** to add the Chinese link to the table under Comprehensive Research Report.

@@ -226,4 +226,4 @@ Approximate line counts to aim for (English version):
 | Quick Stats | 60–80 |
 | Sources | 30–60 |
 
-**Total target: 1,600–1,800 lines / ~70K characters.** Below 1,400 lines suggests missing sections; above 2,000 lines suggests filler.
+**Total target: ~70–80K characters** (the anchor `mcmaster-life-sciences.md` is ~84K characters in ~1,130 lines, so judge length by characters, not lines). A draft well under the target is usually missing sections; one well over it usually has filler.
