@@ -1,6 +1,6 @@
 # Canadian Premed Summer Research Programs: The Canada Version (Summer 2027 Cycle)
 
-> **Research date**: October 27, 2026 | **Live-source verification**: October 27, 2026 (official program pages fetched where reachable; every row carries a verification flag)
+> **Research date**: October 27, 2026 | **Live-source verification**: October 27, 2026 (official program pages fetched where reachable; every row carries a verification flag) | **Refreshed Dec 2026** (Dec 15, 2026: see Section 14; no row changed)
 > **Written for**: a domestic (Canadian citizen/PR, Ontario-resident) student in **Year 1 of McMaster Honours Life Sciences**. Their first realistic research summer is **May–August 2027**, after Year 1.
 > **Inspired by**: a Xiaohongshu post that compiles **US** premed summer research programs (Stanford, Duke, NIH, Fred Hutch and others). For each program it records who can apply, citizenship status, funding, dates and the official link ([xhslink.cn](https://xhslink.cn/o/27CcbX0qyF7)). This document applies the same five fields to Canada. It also adds the field that matters most for a first-year student: **minimum year of study**.
 > **Companion documents**: [mcmaster-life-sci-to-med-school-plan.md](mcmaster-life-sci-to-med-school-plan.md) (where research fits in the OMSAS sketch) and [mcmaster-life-sciences.md](mcmaster-life-sciences.md).
@@ -384,6 +384,7 @@ This section covers year-round and term-time positions, alongside the summer pro
 
 ## 14. Known Gaps and Unverified Items
 
+- **Dec 15, 2026 refresh (as of this date): no row changed.** Every official program host (e.g., our.science.mcmaster.ca, phri.ca, womensacademics.ca, research.lunenfeld.ca, medicine.dal.ca) failed to resolve from the refresh environment, so none could be fetched. A web search found no official 2027 McMaster USRA department deadlines; McMaster Science still lists only the 2026 dates. No flag, stipend or deadline was changed, and the Section 14 items below remain open. Not yet posted or not re-verified: McMaster USRA, OUR Level I/II Summer Research Experience, PHRI, Women's College, Lunenfeld, Dalhousie, IWK, CHU Sainte-Justine, JAX, CSHL, Rockefeller, Mayo, DAAD, Amgen Canada. Existing January dates (unchanged from Oct 27, still unconfirmed for Dec): PHRI Jan 1 – Feb 15; Weizmann Dec 20 – Jan 20; CSHL Jan 15; Dalhousie Jan 15; Hollenberg Jan 21; BCCHR Jan 22; JAX Jan 25. Re-run with these hosts allowed in the session network settings.
 - **2027 dates are mostly unposted** as of Oct 27, 2026. Rows marked † or "2026 cycle" are patterns, not commitments.
 - **Official pages blocked or missing:** IIDR (403), RI-MUHC (CAPTCHA), uOttawa FoM (navigation shell only), Sunnybrook general summer page (404), NIH SIP (403), Huntington Society (404). These rows use search snippets (🔎).
 - **Health-charity studentships** (Heart & Stroke, Diabetes Canada, Kidney Foundation and others) returned no current programs. A browser pass of each charity's funding page is recommended before concluding they no longer exist.

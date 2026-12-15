@@ -1,6 +1,6 @@
 # 加拿大医学预科暑期研究项目：加拿大版（2027 年暑假申请周期）
 
-> **调研日期**：2026 年 10 月 27 日 | **在线来源核实**：2026 年 10 月 27 日（可访问的官方项目页面均已抓取；每一行都带有核实标记）
+> **调研日期**：2026 年 10 月 27 日 | **在线来源核实**：2026 年 10 月 27 日（可访问的官方项目页面均已抓取；每一行都带有核实标记） | **2026 年 12 月更新**（2026 年 12 月 15 日：见第 14 节；无任何行变更）
 > **适用对象**：本地生（加拿大公民/PR、安大略省居民），目前就读**麦马士特大学荣誉生命科学（Honours Life Sciences）一年级**。其第一个现实可行的研究暑假是一年级结束后的 **2027 年 5–8 月**。
 > **灵感来源**：小红书上一篇汇总**美国**医学预科暑期研究项目的帖子（Stanford、Duke、NIH、Fred Hutch 等）。帖子对每个项目记录了谁能申请、公民身份、资助、日期和官方链接（[xhslink.cn](https://xhslink.cn/o/27CcbX0qyF7)）。本文把同样的五个字段用在加拿大，并增加了对一年级学生最关键的一项：**最低年级要求**。
 > **配套文档**：[mcmaster-life-sci-to-med-school-plan-zh.md](mcmaster-life-sci-to-med-school-plan-zh.md)（研究经历在 OMSAS 规划中的位置）和 [mcmaster-life-sciences-zh.md](mcmaster-life-sciences-zh.md)。
@@ -384,6 +384,7 @@
 
 ## 14. 已知缺口与未核实事项
 
+- **2026 年 12 月 15 日更新（截至该日）：无任何行变更。** 更新环境无法解析所有官方项目主机（如 our.science.mcmaster.ca、phri.ca、womensacademics.ca、research.lunenfeld.ca、medicine.dal.ca），因此无法抓取。网络搜索未找到麦克马斯特大学 USRA 各系 2027 年官方截止日期；麦克马斯特理学院页面仍只列出 2026 年日期。未更改任何标记、津贴或截止日期，下列第 14 节事项仍未解决。尚未发布或未重新核实：McMaster USRA、OUR Level I/II 暑期研究体验、PHRI、Women's College、Lunenfeld、Dalhousie、IWK、CHU Sainte-Justine、JAX、CSHL、Rockefeller、Mayo、DAAD、Amgen Canada。现有一月日期（与 10 月 27 日一致，12 月仍未确认）：PHRI 1 月 1 日–2 月 15 日；Weizmann 12 月 20 日–1 月 20 日；CSHL 1 月 15 日；Dalhousie 1 月 15 日；Hollenberg 1 月 21 日；BCCHR 1 月 22 日；JAX 1 月 25 日。请在会话网络设置中允许这些主机后重新运行。
 - **2027 年的日期大多尚未公布**（截至 2026 年 10 月 27 日）。标有 † 或"2026 周期"的行是规律，不是承诺。
 - **官方页面被拦截或缺失：** IIDR（403）、RI-MUHC（验证码）、uOttawa FoM（仅有导航框架）、Sunnybrook 通用暑期页面（404）、NIH SIP（403）、Huntington Society（404）。这些行使用搜索摘要（🔎）。
 - **健康慈善机构奖学金**（Heart & Stroke、Diabetes Canada、Kidney Foundation 等）未返回当前项目。在断定它们不再存在之前，建议用浏览器逐个检查各慈善机构的资助页面。
